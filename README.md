@@ -8,10 +8,16 @@
 </p>
 
 <div align="center">
-  <img src="https://github.com/YN061120.png" width="200" height="200" style="border-radius: 50%;">
+  <div style="width: 200px; height: 200px; border-radius: 50%; overflow: hidden; display: inline-block;">
+    <img src="https://github.com/YN061120.png" alt="Youssef Nabil" width="200" height="200">
+  </div>
 </div>
 
-<h3 align="center">Connect with me:</h3>
+<!-- <div align="center">
+  <img src="https://github.com/YN061120.png" width="200" height="200" style="border-radius: 50%;">
+</div> -->
+
+<h3 align="center">Connect with me</h3>
 <p align="center">
     <a href="https://linkedin.com/in/youssef-nabil-taqawy" target="blank"> <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="youssef-nabil-taqawy" height="30" width="40" /></a>
     <a href="https://kaggle.com/youssefnabiltaqawy" target="blank"><img align="center"src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg"alt="youssefnabiltaqawy" height="30" width="40" /></a>
@@ -21,7 +27,7 @@
     <a href="https://www.leetcode.com/youssef_nabil_takawi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="youssef_nabil_takawi" height="30" width="40" /></a>
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
+<h3 align="center">Languages and Tools</h3>
 <p align="center">
     <a target="_blank" rel="noreferrer" style="text-decoration: none;"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" /> </a>
     <a target="_blank" rel="noreferrer" style="text-decoration: none;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" /> </a>
@@ -33,3 +39,11 @@
     <a target="_blank" rel="noreferrer" style="text-decoration: none;"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" /> </a>
     <a target="_blank" rel="noreferrer" style="text-decoration: none;"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" /> </a>
 </p>
+
+
+<div align="center">
+    <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #5e5353, transparent); width: 40%; margin: 20px auto;">
+    <p style="font-style: italic; color: #666;">
+        &#8220; if <strong>Debugging</strong> means removing bugs, then <strong>Programming</strong> means putting them in &#8221;
+    </p>
+</div>
